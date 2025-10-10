@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warung Nasi Padang - Baluik Lado Hijau Spesial</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#10b981', // Hijau untuk tema makanan sambel hijau
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header dengan Logo dan Navigasi -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <div class="text-2xl font-bold text-primary">Warung Nasi Padang</div>
+            
+            <!-- Navigasi (Flex, hidden di mobile, show di md+) -->
+            <ul class="hidden md:flex space-x-8">
+                <li><a href="#features" class="text-gray-700 hover:text-primary transition-colors duration-300">Menu Spesial</a></li>
+                <li><a href="#testimonials" class="text-gray-700 hover:text-primary transition-colors duration-300">Testimoni</a></li>
+                <li><a href="#contact" class="text-gray-700 hover:text-primary transition-colors duration-300">Kontak</a></li>
+            </ul>
+            
+            <!-- Tombol CTA di Header (Hanya di desktop) -->
+            <a href="#hero" class="hidden md:block bg-primary text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors duration-300">Pesan Sekarang</a>
+            
+            <!-- Mobile Menu Toggle (Sederhana, bisa di-expand dengan JS jika diperlukan) -->
+            <button class="md:hidden text-primary">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="bg-gradient-to-r from-primary to-green-600 text-white py-20">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
+            <!-- Konten Hero (Stack di mobile) -->
+            <div class="md:w-1/2 text-center md:text-left mb-8 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Nikmati Baluik Lado Hijau Autentik</h1>
+                <p class="text-xl mb-6">Di Warung Nasi Padang, rasakan kelezatan belut goreng renyah dengan sambal hijau pedas segar khas Minang. Hidangan spesial kami yang wajib dicoba untuk pengalaman kuliner Padang asli!</p>
+                <a href="#features" class="bg-white text-primary px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors duration-300 inline-block">Lihat Menu</a>
+            </div>
+            
+            <!-- Gambar Hero (Placeholder makanan Padang) -->
+            <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1555939594-58056f625634?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Baluik Lado Hijau" class="rounded-lg shadow-lg w-full h-64 md:h-80 object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Fitur (Grid Layout) - Fokus pada Menu Baluik Lado Hijau -->
+    <section id="features" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Kenapa Pilih Baluik Lado Hijau Kami?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Fitur 1 -->
+                <div class="text-center p-6 bg-gray-50 rounded-lg hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-2xl">🌿</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Bahan Segar Harian</h3>
+                    <p class="text-gray-600">baluik segar dari pasar pagi dan cabai hijau organik, diolah dengan resep turun-temurun untuk rasa autentik Padang.</p>
+                </div>
+                
+                <!-- Fitur 2 -->
+                <div class="text-center p-6 bg-gray-50 rounded-lg hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-2xl">🔥</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Pedas Mantap & Renyah</h3>
+                    <p class="text-gray-600">Sambal lado hijau yang pedas nendang, dipadukan dengan baluik goreng krispi. Cocok untuk pecinta kuliner Minang yang doyan pedas!</p>
+                </div>
+                
+                <!-- Fitur 3 -->
+                <div class="text-center p-6 bg-gray-50 rounded-lg hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-2xl">🍽️</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Porsi Melimpah & Terjangkau</h3>
+                    <p class="text-gray-600">Hidangan lengkap dengan nasi hangat, lauk pendamping, dan harga ramah kantong. Siap saji dalam 5 menit!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Testimoni -->
+    <section id="testimonials" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Apa Kata Pelanggan Kami</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Testimoni 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <p class="text-gray-600 mb-4 italic">"Baluik lado hijau di sini enak banget! Pedasnya pas, belutnya renyah. Wajib coba kalau lagi di sekitar sini."</p>
+                    <div class="flex items-center">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="Pelanggan 1" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Retno Carvera</h4>
+                            <p class="text-sm text-gray-500">Mahasiswa, Karawang</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimoni 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <p class="text-gray-600 mb-4 italic">"Menu spesial baluik lado hijau bikin nagih. Warungnya bersih dan pelayanannya cepat. Rekomendasi untuk keluarga!"</p>
+                    <div class="flex items-center">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="Pelanggan 2" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Budi Santoso</h4>
+                            <p class="text-sm text-gray-500">Pegawai Kantor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
+            <!-- Info Singkat -->
+            <div class="mb-4 md:mb-0 text-center md:text-left">
+                <h3 class="text-xl font-bold mb-2">Warung Nasi Padang</h3>
+                <p class="text-gray-400">Spesialis Baluik Lado Hijau autentik Minang. Kunjungi kami di Jl. Padang Raya No. 123, Padang.</p>
+            </div>
+            
+            <!-- Link Sosial Media (Flex) -->
+            <div class="flex space-x-6">
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Instagram</a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Facebook</a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">WhatsApp</a>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 mt-4 text-center text-gray-400 text-sm border-t border-gray-700 pt-4">
+            &copy; 2023 Warung Nasi Padang. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
